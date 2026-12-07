@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1E3932">
+    <title>VERDE — Coffee Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="wrap nav">
+            <a class="logo" href="#home">
+                VERDE
+                <small>COFFEE STUDIO</small>
+            </a>
+
+            <nav class="links">
+                <a href="#home">Главная</a>
+                <a href="#menu">Меню кофе</a>
+                <a href="#process">Как мы готовим</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+
+            <button class="btn" id="openCart">
+                Корзина <span class="count" id="count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="wrap hero-grid">
+
+                <div class="hero-copy">
+                    <div class="eyebrow">
+                        Specialty Coffee · Ташкент
+                    </div>
+
+                    <h1>
+                        Кофе.<br>
+                        В своём<br>
+                        <em>ритме.</em>
+                    </h1>
+
+                    <p>
+                        Свежеобжаренное спешелти-зерно,
+                        чистый вкус и маленькие ритуалы,
+                        которые делают день лучше.
+                    </p>
+
+                    <a href="#menu" class="btn light">
+                        Выбрать кофе ↗
+                    </a>
+                </div>
+
+                <div class="hero-art" id="heroArt">
+                    <div class="stamp">
+                        SLOW DOWN<br>
+                        SIP GOOD<br>
+                        COFFEE
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="floating"></div>
+        </section>
+
+        <div class="wrap strip">
+            <span>✳ 100% арабика</span>
+            <span>✳ Свежая обжарка</span>
+            <span>✳ Готовим на заказ</span>
+        </div>
+
+        <section class="wrap section" id="menu">
+
+            <div class="section-head">
+                <div>
+                    <div class="eyebrow">01 / Наше меню</div>
+                    <h2>Сами кофе</h2>
+                </div>
+                <p>
+                    От насыщенного эспрессо до нежной матчи.
+                    Найди свой вкус и собери заказ.
+                </p>
+            </div>
+
+            <div class="grid" id="products"></div>
+
+        </section>
+
+        <section class="process section" id="process">
+            <div class="wrap">
+
+                <div class="eyebrow">
+                    02 / От зерна до чашки
+                </div>
+
+                <h2>Всё начинается с деталей.</h2>
+
+                <div class="steps">
+
+                    <article class="step">
+                        <div class="eyebrow">01</div>
+                        <div class="step-icon">✳</div>
+                        <h3>Отбор зерна</h3>
+                        <p>
+                            Выбираем ароматные лоты
+                            с выразительным вкусовым профилем.
+                        </p>
+                    </article>
+
+                    <article class="step">
+                        <div class="eyebrow">02</div>
+                        <div class="step-icon">☀</div>
+                        <h3>Обжарка</h3>
+                        <p>
+                            Раскрываем сладость
+                            и естественные оттенки зерна.
+                        </p>
+                    </article>
+
+                    <article class="step">
+                        <div class="eyebrow">03</div>
+                        <div class="step-icon">≈</div>
+                        <h3>Заваривание</h3>
+                        <p>
+                            Подбираем помол, температуру воды
+                            и время экстракции.
+                        </p>
+                    </article>
+
+                    <article class="step">
+                        <div class="eyebrow">04</div>
+                        <div class="step-icon">♡</div>
+                        <h3>Подача</h3>
+                        <p>
+                            Готовим напиток непосредственно
+                            перед выдачей.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap section" id="faq">
+            <div class="faq">
+
+                <div class="eyebrow">
+                    03 / Вопросы и ответы
+                </div>
+
+                <h2>Часто спрашивают.</h2>
+
+                <details>
+                    <summary>Есть ли доставка?</summary>
+                    <p>
+                        Укажите адрес в заказе.
+                        Менеджер уточнит стоимость
+                        и время доставки.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Можно выбрать растительное молоко?</summary>
+                    <p>
+                        Напишите пожелание в комментарии.
+                        Менеджер подтвердит наличие.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Есть ли кофе без кофеина?</summary>
+                    <p>
+                        Уточните наличие декафа
+                        при оформлении заказа.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Насколько свежая обжарка?</summary>
+                    <p>
+                        Ориентируемся на свежие партии.
+                        Дату обжарки можно уточнить у менеджера.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Как оплатить заказ?</summary>
+                    <p>
+                        Менеджер подтвердит заказ
+                        и согласует способ оплаты.
+                        На сайте оплата не списывается.
+                    </p>
+                </details>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div>
+                <a class="logo" href="#home">
+                    VERDE
+                    <small>COFFEE STUDIO</small>
+                </a>
+                <p>Маленькие ритуалы. Большой вкус.</p>
+            </div>
+
+            <div>
+                <a href="https://t.me/Irvidien"
+                   target="_blank" rel="noopener noreferrer">
+                    Telegram ↗ @Irvidien
+                </a>
+                <p>© <span id="year"></span> VERDE</p>
+            </div>
+        </div>
+    </footer>
+
+    <dialog class="cart-dialog" id="cart">
+
+        <div class="cart-inner">
+
+            <div class="cart-head">
+                <h2>Ваш заказ</h2>
+                <button class="close" id="closeCart"
+                        aria-label="Закрыть">×</button>
+            </div>
+
+            <div id="cartItems"></div>
+
+            <div class="total">
+                <span>Итого</span>
+                <span id="total">0 сум</span>
+            </div>
+
+            <form id="checkout">
+
+                <div class="fields">
+
+                    <label>
+                        Имя
+                        <input
+                            name="customer"
+                            required
+                            maxlength="80"
+                            autocomplete="name"
+                            placeholder="Ваше имя">
+                    </label>
+
+                    <label>
+                        Телефон или Telegram
+                        <input
+                            name="contact"
+                            required
+                            maxlength="100"
+                            placeholder="+998… или @username">
+                    </label>
+
+                    <label>
+                        Адрес / комментарий
+                        <textarea
+                            name="comment"
+                            maxlength="600"
+                            rows="3"
+                            placeholder="Самовывоз, доставка, пожелания"></textarea>
+                    </label>
+
+                    <input name="_honey"
+                           tabindex="-1"
+                           autocomplete="off"
+                           hidden>
+
+                    <label class="consent">
+                        <input type="checkbox"
+                               name="consent"
+                               required>
+                        Согласен на передачу данных
+                        для обработки заказа выбранным способом.
+                    </label>
+
+                </div>
+
+                <div class="actions">
+
+                    <button class="btn"
+                            type="submit" value="email">
+                        Заказать на Email
+                    </button>
+
+                    <button class="btn"
+                            type="submit" value="bot">
+                        Заказать в Telegram
+                    </button>
+
+                    <button class="btn outline"
+                            type="submit" value="direct">
+                        Написать менеджеру в Telegram ↗
+                    </button>
+
+                </div>
+
+                <p class="notice">
+                    Данные передаются в FormSubmit или Telegram
+                    в зависимости от выбранного канала.
+                    Итог подтверждает менеджер.
+                </p>
+
+                <p class="status" id="status"
+                   role="status" aria-live="polite"></p>
+
+            </form>
+        </div>
+    </dialog>
+
+    <div class="toast" id="toast"
+         role="status" aria-live="polite"></div>
+
+</body>
+</html>
